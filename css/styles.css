@@ -33,26 +33,26 @@ p{
 }
 .header{
   box-sizing: border-box;
-  background:#aff;
+  background:#4aa;
   padding: 10px;
   border-style: hidden;
 
 }
 .title{
   box-sizing: border-box;
-  background:#aff;
+  background:#4aa;
   border-style: hidden;
   padding: 10px;
 
 }
 .title-note{
   box-sizing: border-box;
-  background: #aff;
+  background: #4aa;
   border-style: hidden;
   padding: 10px;
 }
 .nav-dock{
-  background: #8ef;
+  background: #499;
   border-radius: 10px;
   border-color: #000;
   border-width: 2px;
@@ -96,7 +96,7 @@ p{
   border-style: solid;
 }
 .footer{
-  background: #8ef;
+  background: #4aa;
   border-radius: 10px;
   border-color: #000;
   border-width: 2px;
