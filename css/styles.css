@@ -1,21 +1,25 @@
-#font-face{
-    font-family: "Rolane";
-    src: url(../fonts/Rolane.ttf) format("truetype");
+@font-face {
+  font-family: 'Rolane';
+  src: url(../fonts/Rolane.ttf) format("truetype");
+  font-family: 'Worgan';
+  src: url(../fonts/Worgan.ttf) format("truetype");
+
 }
 h1{
   font-size: 12px;
-  color: #000;
+  color: #fff;
   text-align: center;
 }
 h2{
   font-size: 42px;
-  color: #000;
+  color: #fff;
   text-align: center;
-  font-family: "Rolane";
+  font-family: 'Worgan';
+  letter-spacing: 2px;
 }
 h3{
-  font-size: 12px;
-  color: #000;
+  font-size: 20px;
+  color: #fff;
   text-align: center;
   word-spacing: auto;
 }
@@ -23,14 +27,19 @@ p{
   text-align: justify;
 }
 .enlace{
+  background: #000;
   box-sizing: border-box;
+  width: 200px;
+  height: 40px;
+  font-family: 'Rolane';
   font-weight: bold;
-  text-shadow: below;
+  font-size: 16px;
+  color: #fff;
   text-align: center;
+  vertical-align: center;
   text-decoration: none;
-  padding-left: 5px;
-  padding-right: 5px;
-  margin: 0 0 0 0;
+  padding: 10px;
+  margin: 0 10px 0 10px;
   border-color: #000;
   border-radius: 10px;
   border-width: 2px;
@@ -38,32 +47,28 @@ p{
 }
 .header{
   box-sizing: border-box;
-  background:#4aa;
-  padding: 10px;
-  border-style: hidden;
+  background:#000;
+  padding: 5px;
 
 }
 .title{
   box-sizing: border-box;
-  background:#4aa;
-  border-style: hidden;
+  background:#000;
+  height: auto;
   padding: 10px;
 
 }
 .title-note{
   box-sizing: border-box;
-  background: #4aa;
-  border-style: hidden;
-  padding: 10px;
+  height: auto;
+  background: #000;
+  padding: 5px;
 }
 .nav-dock{
-  background: #499;
-  border-radius: 10px;
-  border-color: #000;
-  border-width: 2px;
-  border-style: solid;
+  background: #fff;
   display: flex;
   justify-content: center;
+  padding: 10px
 }
 .map{
   box-sizing: border-box;
@@ -83,14 +88,19 @@ p{
 .body-main{
   justify-content: center;
   display: flex;
-  background: #eee;
+  background: #fff;
 
 }
 .social{
   box-sizing: border-box;
+  color: #fff;
+  background: #000;
+  font-family: 'worgan';
   font-weight: bolder;
-  font-size: 30px;
+  font-size: 27px;
   text-shadow: below;
+  word-spacing: 6px;
+  letter-spacing: 2px;
   text-align: center;
   text-decoration: none;
   padding: 10px;
@@ -101,11 +111,7 @@ p{
   border-style: solid;
 }
 .footer{
-  background: #4aa;
-  border-radius: 10px;
-  border-color: #000;
-  border-width: 2px;
-  border-style: solid;
+  background: #000;
   display: flex;
   justify-content: center;
   padding: 10px 0 10px 0px;
