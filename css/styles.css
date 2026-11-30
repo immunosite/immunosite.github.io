@@ -3,7 +3,6 @@
   src: url(../fonts/Rolane.ttf) format("truetype");
   font-family: 'Worgan';
   src: url(../fonts/Worgan.ttf) format("truetype");
-
 }
 h1{
   font-size: 12px;
@@ -15,64 +14,132 @@ h2{
   color: #fff;
   text-align: center;
   font-family: 'Worgan';
-  letter-spacing: 2px;
+  letter-spacing: 2.5px;
 }
 h3{
   font-size: 20px;
   color: #fff;
   text-align: center;
   word-spacing: auto;
+  font-family: strong;
+  letter-spacing: 3px;
 }
 p{
   text-align: justify;
+}
+body{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100vw
+}
+.form{
+  background: #fff;
+  text-align: center;
+  width: fit-content;
+  border: 4px solid #000;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px 10px #000;
+  padding: 20px;
+  margin: auto;
+}
+.form-bg{
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(#000, transparent);
+  margin: 0 0 100px 0
+}
+input{
+  font-family: Rolane;
+  width: 100%;
+  margin: auto;
+  padding: 6px 0px
+}
+select{
+  text-align: center;
+  width: fit-content;
+
+}
+.consulta{
+  font-family: Rolane;
+  height:100px;
+  width: 100%;
+  resize: vertical;
+}
+label{
+  display: flex;
+  justify-content: center;
+  font-family: 'Caviar Dreams';
+  margin: 4px;
+}
+.img{
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(#000,transparent);
+  width: 100vw;
+  
+}
+.image-border{
+  width:fit-content;
+  height: fit-content;
+  border: 4px solid #000;
+  box-shadow: 0 20px 70px 10px #000;
+}
+.separador{
+  width: 100vw;
+  height: 50px;
 }
 .enlace{
   background: #000;
   box-sizing: border-box;
   width: 200px;
   height: 40px;
-  font-family: 'Rolane';
+  align-self:center;
+  font-family: 'strong';
   font-weight: bold;
-  font-size: 16px;
+  font-size:12px;
   color: #fff;
   text-align: center;
   vertical-align: center;
   text-decoration: none;
   padding: 10px;
   margin: 0 10px 0 10px;
-  border-color: #000;
+  border: 2px solid #000;
   border-radius: 10px;
-  border-width: 2px;
-  border-style: solid;
 }
 .header{
   box-sizing: border-box;
   background:#000;
   padding: 5px;
-
+  width: 100vw;
+  border-style: hidden;
 }
 .title{
   box-sizing: border-box;
   background:#000;
   height: auto;
-  padding: 10px;
-
+  padding: 7px;
+  width: 100vw;
 }
 .title-note{
   box-sizing: border-box;
   height: auto;
   background: #000;
-  padding: 5px;
+  padding: 3px;
+  width: 100vw;
 }
 .nav-dock{
   background: #fff;
   display: flex;
   justify-content: center;
-  padding: 10px
+  padding: 10px;
+  width: 100vw;
 }
 .map{
   box-sizing: border-box;
-  width: 820px;
+  width: fit-content;
   height: 420px;
   text-align: center;
   align-self: center;
@@ -83,13 +150,24 @@ p{
   border-color: #000;
   box-shadow: #000;
   margin: 20px 0 20px 0;
-
 }
 .body-main{
   justify-content: center;
   display: flex;
   background: #fff;
-
+}
+.map-container{
+  justify-content: center;
+  display: flex;
+  background: linear-gradient(#000,transparent);
+  padding:10px 0 50px 0;
+}
+.list{
+  font-family: strong;
+  font-weight: bolder;
+  text-align: justify;
+  box-sizing: border-box;
+  margin: auto;
 }
 .social{
   box-sizing: border-box;
@@ -111,8 +189,13 @@ p{
   border-style: solid;
 }
 .footer{
-  background: #000;
   display: flex;
   justify-content: center;
-  padding: 10px 0 10px 0px;
+  width: 100vw;
+  margin: auto;
+}
+footer{
+  background: linear-gradient(transparent,#000);
+  padding: 100px 0 20px 0px;
+  width: 100vw;
 }
