@@ -49,6 +49,7 @@ body{
   box-shadow: 0 20px 50px 10px #000;
   padding: 20px;
   margin: auto;
+  margin-top: 35px;
 }
 .form-bg{
   display: flex;
