@@ -3,66 +3,71 @@
   <head>
     <title>Agendar una cita - Immunosite</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <nav>
+      <div class="nav-dock">
+        <a href="../index.html" class="enlace" title="Regresar al inicio">Regresa al inicio</a>
+        <a href="../html/quienes_somos.html" title="Quienes somos" class="enlace">Quienes somos</a>
+        <a href="../html/mapa.html" title="Encuentranos" class="enlace">Ubicacion</a>
+        <a href="../html/indice_blog.html" title="Blog medico" class="enlace">Blog y articulos</a>
+      </div>
+    </nav>
   </head>
   <body>
-    <div class="nav-dock">
-      <a href="../index.html" class="enlace" title="Regresar al inicio">Regresa al inicio</a>
-      <a href="../html/quienes_somos.html" title="Quienes somos" class="enlace">Quienes somos</a>
-      <a href="../html/mapa.html" title="Encuentranos" class="enlace">Ubicacion</a>
-      <a href="../html/indice_blog.html" title="Blog medico" class="enlace">Blog y articulos</a>
+    <div class="bg">
+      <div class="title">
+        <h2>Agenda tu cita</h2>
+      </div>
+      <div class="title-note">
+        <h3>Llena el siguiente formulario para agendar una cita</h3>
+      </div>
+      <div class="form-bg">
+        <form class="form">
+          <label for="nombre">Nombres completos:</label>
+          <input type="text" id="nombre" name="Nombres" required minlenght="3" placeholder="Escribe tu nombre">
+          <label for="apellido">Apellidos completos:</label>
+          <input type="text" id="apellido" name="Apellidos" required placeholder="Escribe tus apellidos">
+          <label for="telefono">Telefono:</label>
+          <input type="number" id="telefono" name="Telefono" minlength="9" maxlenght="9" required placeholder="Escribe tu numero de telefono">
+          <label for="origin">Provincia de origen:</label>
+          <select id="origin" name="Lugar de origen" placeholder="Escoja su provincia">
+            <option value="Lima Metropolitana">Lima Metropolitana</option>
+            <option value="Amazonas">Amazonas</option>
+            <option value="Ancash">Ancash</option>
+            <option value="Apurimac">Apurimac</option>
+            <option value="Arequipa">Arequipa</option>
+            <option value="Ayacucho">Ayacucho</option>
+            <option value="Cajamarca">Cajamarca</option>
+            <option value="Callao">Callao</option>
+            <option value="Cusco">Cusco</option>
+            <option value="Huancavelica">Huancavelica</option>
+            <option value="Huanuco">Huanuco</option>
+            <option value="Ica">Ica</option>
+            <option value="Junin">Junin</option>
+            <option value="La Libertad">La Libertad</option>
+            <option value="Lambayeque">Lambayeque</option>
+            <option value="Lima provincias">Lima Provincias</option>
+            <option value="Loreto">Loreto</option>
+            <option value="Madre de Dios">Madre de Dios</option>
+            <option value="Moquegua">Moquegua</option>
+            <option value="Pasco">Pasco</option>
+            <option value="Piura">Piura</option>
+            <option value="Puno">Puno</option>
+            <option value="San Martin">San Martin</option>
+            <option value="Tacna">Tacna</option>
+            <option value="Tumbes">Tumbes</option>
+            <option value="Ucayali">Ucayali</option>
+          </select>
+          <label for="fnac">Escriba su fecha de nacimiento:</label>
+          <input type="date" id="fnac" name="Fecha de nacimiento" required>
+          <label for="email">Ingrese su correo electronico:</label>
+          <input type="email" id="email" name="Correo" required placeholder="Tu correo">
+          <label for="mtcons">Escriba brevemente el motivo de su consulta:</label>
+          <textarea class="consulta"  placeholder="Escribe el motivo de consulta"></textarea>
+          <input class="button" type="submit" value="Enviar">
+        </form>
+      </div>
     </div>
-    <div class="title">
-      <h2>Agenda tu cita</h2>
-    </div>
-    <div class="title-note">
-      <h3>Llena el siguiente formulario para agendar una cita</h3>
-    </div>
-    <div class="form-bg">
-      <form class="form">
-        <label for="nombre">Nombres completos:</label>
-        <input type="text" id="nombre" name="Nombres" required minlenght="3" placeholder="Escribe tu nombre">
-        <label for="apellido">Apellidos completos:</label>
-        <input type="text" id="apellido" name="Apellidos" required placeholder="Escribe tus apellidos">
-        <label for="telefono">Telefono:</label>
-        <input type="number" id="telefono" name="Telefono" minlength="9" maxlenght="9" required placeholder="Escribe tu numero de telefono">
-        <label for="origin">Provincia de origen:</label>
-        <select id="origin" name="Lugar de origen" placeholder="Escoja su provincia">
-          <option value="Lima Metropolitana">Lima Metropolitana</option>
-          <option value="Amazonas">Amazonas</option>
-          <option value="Ancash">Ancash</option>
-          <option value="Apurimac">Apurimac</option>
-          <option value="Arequipa">Arequipa</option>
-          <option value="Ayacucho">Ayacucho</option>
-          <option value="Cajamarca">Cajamarca</option>
-          <option value="Callao">Callao</option>
-          <option value="Cusco">Cusco</option>
-          <option value="Huancavelica">Huancavelica</option>
-          <option value="Huanuco">Huanuco</option>
-          <option value="Ica">Ica</option>
-          <option value="Junin">Junin</option>
-          <option value="La Libertad">La Libertad</option>
-          <option value="Lambayeque">Lambayeque</option>
-          <option value="Lima provincias">Lima Provincias</option>
-          <option value="Loreto">Loreto</option>
-          <option value="Madre de Dios">Madre de Dios</option>
-          <option value="Moquegua">Moquegua</option>
-          <option value="Pasco">Pasco</option>
-          <option value="Piura">Piura</option>
-          <option value="Puno">Puno</option>
-          <option value="San Martin">San Martin</option>
-          <option value="Tacna">Tacna</option>
-          <option value="Tumbes">Tumbes</option>
-          <option value="Ucayali">Ucayali</option>
-        </select>
-        <label for="fnac">Escriba su fecha de nacimiento:</label>
-        <input type="date" id="fnac" name="Fecha de nacimiento" required>
-        <label for="email">Ingrese su correo electronico:</label>
-        <input type="email" id="email" name="Correo" required placeholder="Tu correo">
-        <label for="mtcons">Escriba brevemente el motivo de su consulta:</label>
-        <textarea class="consulta"  placeholder="Escribe el motivo de consulta"></textarea>
-        <input class="button" type="submit" value="Enviar">
-      </form>
-    </div>
+    
   </body>
   <footer>
     <div class="footer">
