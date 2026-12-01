@@ -10,12 +10,43 @@
   font-family: 'Caviar Dreams bold';
   src: url(../fonts/CaviarDreams_Bold.ttf) format("truetype");
 }
-
+body{
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background: url(../img/logo-fs.jpg) center / contain fixed #fffa;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  font-family: 'Caviar Dreams';
+}
+header ul{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #444;
+  display: flex;
+  border-bottom: 2px solid #666;
+}
+ul li a{
+  display: block;
+  color: #fff;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+ul li a:hover{
+  background-color: #111;
+}
+.active{
+  background-color:#fff;
+  color: #000;
+}
 h1{
   font-size: 12px;
+  font-family: inherit;
   color: #000;
   text-align: center;
 }
+
 h2{
   font-size: 42px;
   color: #fff;
@@ -34,19 +65,6 @@ h3{
 p{
   text-align: justify;
 }
-body{
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  width: 100vw;
-  background: url(../img/logo-fs.jpg) center / contain fixed #fffa;
-  background-repeat: no-repeat;
-  background-blend-mode: lighten;
-}
-.bg{
-  background: linear-gradient(#000, transparent);
-  border-radius: 10px;
-}
 .form{
   background: #fff;
   text-align: center;
@@ -57,13 +75,11 @@ body{
   padding: 20px;
   margin: auto;
   margin-top: 35px;
-  opacity: 100%
 }
 .form-bg{
   display: flex;
   justify-content: center;
   margin: 0 0 100px 0;
-  opacity: 100% !important;
 }
 input, select, textarea{
   font-family: 'Rolane';
@@ -73,22 +89,13 @@ input, select, textarea{
   padding: 6px 0px;
   border: none;
   border-bottom: 2px solid #888;
-  opacity: 100%
 }
 input [type="submit"]{
   color: #000;
-  background-color: #666
-  opacity: 100%
+  background-color: #666;
 }
 select{
   text-align: center;
-  opacity: 100%
-
-}
-ul{
-  line-height: 30px;
-  padding-right: 25px
-  opacity: 100%
 }
 .consulta{
   font-family: 'Rolane';
@@ -110,10 +117,7 @@ label{
   align-items: center;
   margin: auto;
   justify-content: center;
-  background: linear-gradient(#000,transparent);
-  width: 100vw;
-  opacity: 100%
-  
+  background: #4443
 }
 .image-border{
   width:fit-content;
@@ -122,7 +126,7 @@ label{
   box-shadow: 0 20px 70px 10px #000;
   margin: auto;
   margin-top: 40px;
-  opacity: 100%
+  margin-bottom: 40px;
 }
 .separador{
   width: 100vw;
@@ -145,20 +149,12 @@ label{
   padding: 10px;
   margin: auto;
   border: none;
-  border-right: 2px solid #fff;
-  border-left: 2px solid #fff;
-}
-.enlace:hover{
-  color: #aaf;
-  background-color: #333;
+  border-right: 2px solid #fffd;
+  border-left: 2px solid #fffd;
 }
 .social:hover{
   color: #aaf;
   background-color: #333;
-}
-.enlace:active{
-  color: #88f;
-  background-color: #666;
 }
 .social:active{
   color: #88f;
@@ -166,37 +162,33 @@ label{
 }
 .header{
   box-sizing: border-box;
-  background:#fff;
+  background:#fffd;
   padding: 5px;
   width: 100%;
   margin: auto;
 }
 .title{
   box-sizing: border-box;
-  background:#000;
+  background:#444;
   height: auto;
-  padding: 7px;
+  padding: 10px 10px;
   margin: auto;
-  width: 100%;
   border: transparent;
-  border-radius: 20px 20px 0 0;
-
 }
 .title-note{
   box-sizing: border-box;
   height: auto;
-  background: #000;
+  background: #444;
   padding: 4px;
-  width: 100%;
   border: none;
 }
 .nav-dock{
-  background: #fff;
+  background: #fff3;
   display: flex;
   justify-content: center;
-  padding: 10px 0 10px 0;
-  width: 100vw;
-  margin: auto;
+  padding: 0;
+  width: 100%;
+  margin: 0;
 }
 .map{
   box-sizing: border-box;
@@ -223,16 +215,25 @@ label{
   background: linear-gradient(#000,transparent);
   padding:10px 0 50px 0;
 }
+.list-container{
+  background-color: #4443;
+  padding: 0 0 40px 0;
+}
 .list{
   font-family: sans-serif;
   font-weight: bolder;
   text-align: justify;
   box-sizing: border-box;
-  margin: auto;
+  margin: auto 15px auto 15px;
   background-color: #5553;
   border: 2px solid #666;
   border-radius: 10px;
   padding: 0 20px 0 10px;
+}
+.list ul li{
+  list-style-type: none;
+  margin:0;
+  padding:0;
 }
 .social{
   box-sizing: border-box;
@@ -255,13 +256,13 @@ label{
 .footer{
   display: flex;
   justify-content: center;
-  width: 100vw;
-  margin: auto;
 }
 footer{
-  background: linear-gradient(transparent,#000);
-  padding: 100px 0 20px 0px;
-  width: 100vw;
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  background: #4443;
+  padding: 20px 0 20px 0px;
 }
 .logo-banner{
   width: 100vw;
@@ -274,21 +275,42 @@ footer{
   display: flex;
   flex-direction: row;
   justify-content: center;
-  background: radial-gradient(#333a,transparent, transparent)
+  background: radial-gradient(#333a,transparent, transparent);
+  padding: 20px 40px;
 }
 .text-container{
-  font-family: 'Caviar Dreams';
   border: 2px solid #666;
   border-radius: 10px;
-  background-color: #0004;
-  padding: 5px;
+  background-color: #fff6;
+  padding: 10px;
   margin: 4px;
 }
 .img-container1{
   background: url(../img/sneezing.jpg)center / cover scroll #fff;
+  height: 400px;
   background-repeat: no-repeat;
-  width: 100%;
+  width: 600px;
+  max-width: 600px;
+  min-width: 200px;
   border: 2px solid #666;
   border-radius: 10px;
   margin: 4px;
+  padding: 20px
+}
+.img-container2{
+  background: url(../img/penicillin.jpg)center / cover scroll #fff;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 200px;
+  max-width: 200px;
+  border: 2px solid #666;
+  border-radius: 10px;
+  margin: 4px;
+}
+.index-text-info{
+  text-align: justify;
+  font-size: 24px;
+  font-family: 'Caviar Dreams';
+  vertical-align: center;
+  color: #222;
 }
