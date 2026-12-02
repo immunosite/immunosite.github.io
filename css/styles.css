@@ -27,18 +27,50 @@ header ul{
   display: flex;
   border-bottom: 2px solid #666;
 }
-ul li a{
+nav ul li a{
   display: block;
   color: #fff;
   padding: 14px 16px;
   text-decoration: none;
 }
-ul li a:hover{
+nav ul li a:hover{
   background-color: #111;
 }
-.active{
+nav .active{
   background-color:#fff;
   color: #000;
+}
+.socials-links{
+  margin: 0 10px 0 10px;
+  border: none;
+  border-right: 2px solid #888;
+  padding: 20px 40px 20px 5px;
+}
+.socials-links ul{
+  display: block;
+  padding: 0;
+}
+.socials-links ul li{
+  display: block;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+}
+.socials-links ul li a{
+  color: #fff;
+  text-decoration: none;
+}
+.logo-copyright{
+  display: block;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  border: none;
+  border-right: 2px solid #666;
+}
+.logo-copyright p{
+  font-family: 'Caviar Dreams';
+  text-align: center;
 }
 h1{
   font-size: 12px;
@@ -46,7 +78,6 @@ h1{
   color: #000;
   text-align: center;
 }
-
 h2{
   font-size: 42px;
   color: #fff;
@@ -133,33 +164,6 @@ label{
   height: 50px;
   opacity: 100%
 }
-.enlace{
-  background: #000;
-  box-sizing: border-box;
-  width: 200px;
-  height: 40px;
-  align-self:center;
-  font-family: 'strong';
-  font-weight: bold;
-  font-size:12px;
-  color: #fff;
-  text-align: center;
-  vertical-align: center;
-  text-decoration: none;
-  padding: 10px;
-  margin: auto;
-  border: none;
-  border-right: 2px solid #fffd;
-  border-left: 2px solid #fffd;
-}
-.social:hover{
-  color: #aaf;
-  background-color: #333;
-}
-.social:active{
-  color: #88f;
-  background-color: #666;
-}
 .header{
   box-sizing: border-box;
   background:#fffd;
@@ -181,14 +185,6 @@ label{
   background: #444;
   padding: 4px;
   border: none;
-}
-.nav-dock{
-  background: #fff3;
-  display: flex;
-  justify-content: center;
-  padding: 0;
-  width: 100%;
-  margin: 0;
 }
 .map{
   box-sizing: border-box;
@@ -235,33 +231,13 @@ label{
   margin:0;
   padding:0;
 }
-.social{
-  box-sizing: border-box;
-  color: #fff;
-  background: #000;
-  font-family: 'worgan';
-  font-weight: bolder;
-  font-size: 20px;
-  word-spacing: 6px;
-  letter-spacing: 2px;
-  text-align: center;
-  text-decoration: none;
-  padding: 10px;
-  margin: 5px 50px 100px 50px;
-  border-color: #000;
-  border-radius: 10px;
-  border-width: 2px;
-  border-style: solid;
-}
-.footer{
-  display: flex;
-  justify-content: center;
-}
 footer{
   display:flex;
+  color: #fff;
   flex-direction: row;
   justify-content: center;
-  background: #4443;
+  text-align: left;
+  background: #444d;
   padding: 20px 0 20px 0px;
 }
 .logo-banner{
@@ -291,7 +267,7 @@ footer{
   background-repeat: no-repeat;
   width: 600px;
   max-width: 600px;
-  min-width: 200px;
+  min-width: 400px;
   border: 2px solid #666;
   border-radius: 10px;
   margin: 4px;
