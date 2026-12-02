@@ -1,23 +1,42 @@
 @font-face {
   font-family: 'Rolane';
   src: url(../fonts/Rolane.ttf) format("truetype");
+}
+@font-face{
   font-family: 'Worgan';
   src: url(../fonts/Worgan.ttf) format("truetype");
+}
+@font-face{
   font-family: 'Strong';
   src: url(../fonts/Strong.ttf) format("truetype");
+}
+@font-face{  
   font-family: 'Caviar Dreams';
   src: url(../fonts/CaviarDreams.ttf) format("truetype");
+}
+@font-face{
   font-family: 'Caviar Dreams bold';
   src: url(../fonts/CaviarDreams_Bold.ttf) format("truetype");
 }
+@media{
+  
+} 
 body{
   text-align: center;
   margin: 0;
   padding: 0;
+  font-family: 'Caviar Dreams';
+
+}
+.bg{
   background: url(../img/logo-fs.jpg) center / contain fixed #fffa;
   background-repeat: no-repeat;
   background-blend-mode: lighten;
-  font-family: 'Caviar Dreams';
+}
+header{
+  display: block;
+  margin: 0;
+  padding: 0;
 }
 header ul{
   list-style-type: none;
@@ -28,13 +47,17 @@ header ul{
   border-bottom: 2px solid #666;
 }
 nav ul li a{
+  box-sizing: border-box;
   display: block;
   color: #fff;
   padding: 14px 16px;
   text-decoration: none;
+  transition-property: background-color, color;
+  transition-duration: 0.5s;
 }
 nav ul li a:hover{
   background-color: #111;
+  border-bottom: 2px solid #888;
 }
 nav .active{
   background-color:#fff;
@@ -43,20 +66,44 @@ nav .active{
 .socials-links{
   margin: 0 10px 0 10px;
   border: none;
+  font-size: 14px;
   border-right: 2px solid #888;
   padding: 20px 40px 20px 5px;
+  width: fit-content;
 }
+.contact-links{
+  margin: 0 5px 0 10px;
+  font-size: 14px;
+  text-align: right;
+  border: none;
+  border-left: 2px solid #888;
+  padding: 20px 40px 20px 5px;
+  width: fit-content;
+}  
 .socials-links ul{
   display: block;
   padding: 0;
 }
 .socials-links ul li{
-  display: block;
   list-style-type: none;
   margin: 0;
   padding: 10px;
 }
 .socials-links ul li a{
+  color: #fff;
+  text-decoration: none;
+}
+.contact-links ul{
+  display: block;
+  padding: 0;
+}
+.contact-links ul li{
+  display: block;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+}
+.contact-links ul li a{
   color: #fff;
   text-decoration: none;
 }
@@ -66,12 +113,18 @@ nav .active{
   text-align: center;
   padding: 40px 20px;
   border: none;
-  border-right: 2px solid #666;
+  margin: auto;
+}
+.logo-copyright img{
+  padding: 10px;
 }
 .logo-copyright p{
   font-family: 'Caviar Dreams';
   text-align: center;
+  font-size: 10px;
+  color: #ddd
 }
+
 h1{
   font-size: 12px;
   font-family: inherit;
@@ -82,7 +135,7 @@ h2{
   font-size: 42px;
   color: #fff;
   text-align: center;
-  font-family: 'Caviar Dreams bold';
+  font-family: inherit;
   letter-spacing: 2.5px;
 }
 h3{
@@ -166,20 +219,21 @@ label{
 }
 .header{
   box-sizing: border-box;
+  display: block;
   background:#fffd;
   padding: 5px;
-  width: 100%;
-  margin: auto;
+  margin: 0;
 }
 .title{
   box-sizing: border-box;
   background:#444;
   height: auto;
   padding: 10px 10px;
-  margin: auto;
+  margin: 0;
   border: transparent;
 }
 .title-note{
+  font-family: inherit;
   box-sizing: border-box;
   height: auto;
   background: #444;
@@ -241,11 +295,7 @@ footer{
   padding: 20px 0 20px 0px;
 }
 .logo-banner{
-  width: 100vw;
-  height: 220px;
-  background-image: url(../img/banner.jpg);
-  background-size: cover;
-  background-position: center;
+  color: #444;
 }
 .block-informativo1{
   display: flex;
@@ -262,16 +312,15 @@ footer{
   margin: 4px;
 }
 .img-container1{
-  background: url(../img/sneezing.jpg)center / cover scroll #fff;
-  height: 400px;
-  background-repeat: no-repeat;
-  width: 600px;
-  max-width: 600px;
-  min-width: 400px;
+  box-sizing: border-box;
+  display: block;
   border: 2px solid #666;
   border-radius: 10px;
   margin: 4px;
-  padding: 20px
+  padding: 0;
+}
+.block__img{
+  
 }
 .img-container2{
   background: url(../img/penicillin.jpg)center / cover scroll #fff;
