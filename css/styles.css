@@ -3,6 +3,12 @@ body{
   margin: 0;
   padding: 0;
   font-family: 'Caviar Dreams';
+
+}
+.bg{
+  background: url(../img/logo-fs.jpg) center / contain fixed #fffa;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
 }
 header{
   display: block;
@@ -15,7 +21,7 @@ header ul{
   padding: 0;
   background-color: #444;
   display: flex;
-  border-bottom: 2px solid #666;
+  border-bottom: 2px solid #888;
 }
 nav ul li a{
   box-sizing: border-box;
@@ -28,7 +34,8 @@ nav ul li a{
 }
 nav ul li a:hover{
   background-color: #111;
-  border-bottom: 2px solid #888;
+  border-top: 4px solid #fff;
+  color: #fff;
 }
 nav .active{
   background-color:#fff;
