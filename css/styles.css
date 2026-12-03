@@ -1,37 +1,8 @@
-@font-face {
-  font-family: 'Rolane';
-  src: url(../fonts/Rolane.ttf) format("truetype");
-}
-@font-face{
-  font-family: 'Worgan';
-  src: url(../fonts/Worgan.ttf) format("truetype");
-}
-@font-face{
-  font-family: 'Strong';
-  src: url(../fonts/Strong.ttf) format("truetype");
-}
-@font-face{  
-  font-family: 'Caviar Dreams';
-  src: url(../fonts/CaviarDreams.ttf) format("truetype");
-}
-@font-face{
-  font-family: 'Caviar Dreams bold';
-  src: url(../fonts/CaviarDreams_Bold.ttf) format("truetype");
-}
-@media{
-  
-} 
 body{
   text-align: center;
   margin: 0;
   padding: 0;
   font-family: 'Caviar Dreams';
-
-}
-.bg{
-  background: url(../img/logo-fs.jpg) center / contain fixed #fffa;
-  background-repeat: no-repeat;
-  background-blend-mode: lighten;
 }
 header{
   display: block;
@@ -63,68 +34,15 @@ nav .active{
   background-color:#fff;
   color: #000;
 }
-.socials-links{
-  margin: 0 10px 0 10px;
-  border: none;
-  font-size: 14px;
-  border-right: 2px solid #888;
-  padding: 20px 40px 20px 5px;
-  width: fit-content;
-}
-.contact-links{
-  margin: 0 5px 0 10px;
-  font-size: 14px;
-  text-align: right;
-  border: none;
-  border-left: 2px solid #888;
-  padding: 20px 40px 20px 5px;
-  width: fit-content;
-}  
-.socials-links ul{
-  display: block;
-  padding: 0;
-}
-.socials-links ul li{
-  list-style-type: none;
-  margin: 0;
-  padding: 10px;
-}
-.socials-links ul li a{
+footer{
+  display:flex;
   color: #fff;
-  text-decoration: none;
-}
-.contact-links ul{
-  display: block;
-  padding: 0;
-}
-.contact-links ul li{
-  display: block;
-  list-style-type: none;
-  margin: 0;
-  padding: 10px;
-}
-.contact-links ul li a{
-  color: #fff;
-  text-decoration: none;
-}
-.logo-copyright{
-  display: block;
+  flex-direction: row;
   justify-content: center;
-  text-align: center;
-  padding: 40px 20px;
-  border: none;
-  margin: auto;
+  text-align: left;
+  background: #444d;
+  padding: 20px 0 20px 0px;
 }
-.logo-copyright img{
-  padding: 10px;
-}
-.logo-copyright p{
-  font-family: 'Caviar Dreams';
-  text-align: center;
-  font-size: 10px;
-  color: #ddd
-}
-
 h1{
   font-size: 12px;
   font-family: inherit;
@@ -149,22 +67,6 @@ h3{
 p{
   text-align: justify;
 }
-.form{
-  background: #fff;
-  text-align: center;
-  width: fit-content;
-  border: 4px solid #000;
-  border-radius: 20px;
-  box-shadow: 0 20px 50px 10px #000;
-  padding: 20px;
-  margin: auto;
-  margin-top: 35px;
-}
-.form-bg{
-  display: flex;
-  justify-content: center;
-  margin: 0 0 100px 0;
-}
 input, select, textarea{
   font-family: 'Rolane';
   color: #333;
@@ -181,13 +83,6 @@ input [type="submit"]{
 select{
   text-align: center;
 }
-.consulta{
-  font-family: 'Rolane';
-  height:100px;
-  width: 100%;
-  resize: vertical;
-  opacity: 100%
-}
 label{
   display: flex;
   justify-content: center;
@@ -195,147 +90,7 @@ label{
   margin: 4px;
   opacity: 100%
 }
-.img{
-  display: flex;
-  text-align: center;
-  align-items: center;
-  margin: auto;
-  justify-content: center;
-  background: #4443
-}
-.image-border{
-  width:fit-content;
-  height: fit-content;
-  border: 4px solid #000;
-  box-shadow: 0 20px 70px 10px #000;
-  margin: auto;
-  margin-top: 40px;
-  margin-bottom: 40px;
-}
-.separador{
-  width: 100vw;
-  height: 50px;
-  opacity: 100%
-}
-.header{
-  box-sizing: border-box;
-  display: block;
-  background:#fffd;
-  padding: 5px;
-  margin: 0;
-}
-.title{
-  box-sizing: border-box;
-  background:#444;
-  height: auto;
-  padding: 10px 10px;
-  margin: 0;
-  border: transparent;
-}
-.title-note{
-  font-family: inherit;
-  box-sizing: border-box;
-  height: auto;
-  background: #444;
-  padding: 4px;
-  border: none;
-}
-.map{
-  box-sizing: border-box;
-  width: fit-content;
-  height: 420px;
-  text-align: center;
-  align-self: center;
-  align-content: center;
-  border-style: solid;
-  border-radius: 20px;
-  border-width: 10px;
-  border-color: #000;
-  box-shadow: #000;
-  margin: auto;
-}
-.body-main{
-  justify-content: center;
-  display: flex;
-  background: #fff9;
-}
-.map-container{
-  justify-content: center;
-  display: flex;
-  background: linear-gradient(#000,transparent);
-  padding:10px 0 50px 0;
-}
-.list-container{
-  background-color: #4443;
-  padding: 0 0 40px 0;
-}
-.list{
-  font-family: sans-serif;
-  font-weight: bolder;
-  text-align: justify;
-  box-sizing: border-box;
-  margin: auto 15px auto 15px;
-  background-color: #5553;
-  border: 2px solid #666;
-  border-radius: 10px;
-  padding: 0 20px 0 10px;
-}
-.list ul li{
-  list-style-type: none;
-  margin:0;
-  padding:0;
-}
-footer{
-  display:flex;
-  color: #fff;
-  flex-direction: row;
-  justify-content: center;
-  text-align: left;
-  background: #444d;
-  padding: 20px 0 20px 0px;
-}
-.logo-banner{
-  color: #444;
-}
-.block-informativo1{
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  background: radial-gradient(#333a,transparent, transparent);
-  padding: 20px 40px;
-}
-.text-container{
-  border: 2px solid #666;
-  border-radius: 10px;
-  background-color: #fff6;
-  padding: 10px;
-  margin: 4px;
-}
-.img-container1{
-  box-sizing: border-box;
-  display: block;
-  border: 2px solid #666;
-  border-radius: 10px;
-  margin: 4px;
-  padding: 0;
-}
-.block__img{
-  
-}
-.img-container2{
-  background: url(../img/penicillin.jpg)center / cover scroll #fff;
-  background-repeat: no-repeat;
-  width: 200px;
-  height: 200px;
-  max-width: 200px;
-  border: 2px solid #666;
-  border-radius: 10px;
-  margin: 4px;
-}
-.index-text-info{
-  text-align: justify;
-  font-size: 24px;
-  font-family: 'Caviar Dreams';
-  vertical-align: center;
-  color: #222;
-}
+
+
+
+
