@@ -1,21 +1,24 @@
 .container{
-    width: 100%;
-    padding-right: 15px;
-    padding-left: 15px;
-    margin-right: auto;
-    margin-left: auto;
+  box-sizing: border-box;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
 }
 .row{
-    display: flex;
-    max-width: 100%;
-    flex-wrap: wrap;
-    padding-left: 15px;
-    padding-right: 15px;
+  box-sizing: border-box;
+  display: flex;
+  max-width: 100%;
+  flex-wrap: wrap;
+  padding-left: 15px;
+  padding-right: 15px;
 }
-.bg-logo{
-  background: url(../img/logo-fs.jpg) center / contain fixed #fffa;
-  background-repeat: no-repeat;
-  background-blend-mode: lighten;
+.body{
+  box-sizing: border-box;
+  padding: 20px 10px;
+  justify-content: center;
+  align-items: center;
 }
 .socials-links{
   margin: 0 10px 0 10px;
@@ -110,11 +113,6 @@
   margin-top: 40px;
   margin-bottom: 40px;
 }
-.body-main{
-  justify-content: center;
-  display: flex;
-  background: #fff9;
-}
 .map-container{
   justify-content: center;
   display: flex;
@@ -144,36 +142,51 @@
 .logo-banner{
   color: #444;
 }
-.block-informativo1{
+.body{
   display: flex;
   flex-wrap: wrap;
-  max-width: 100%;
-  justify-content:flex-start;
-  background: radial-gradient(#333a,transparent, transparent);
-  padding: 20px 40px;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
 }
 .services{
-  display:inline-block;
-  border: 2px solid #666;
-  border-radius: 5px;
-  background-color: #fff6;
-  padding: 10px;
-  margin: 4px;
+  width: 40vw;
+  overflow: auto;
+  border: hidden;
+  background-color: transparent;
+  padding: 20px 30px;
+  margin: auto;
 }
 .services__text__title{
   text-transform: uppercase;
-  word-break: normal;
+  font-weight: bolder;
+  font-size: 22px;
 }
 .services__text__body{
-  font-size: 10px;
+  font-size: 16px;
+  font-weight: bolder;
 }
-.img-container1{
-  box-sizing: border-box;
-  display: block;
-  border: 2px solid #666;
-  border-radius: 10px;
-  margin: 4px;
-  padding: 0;
+.services--button{
+  box-sizing:border-box;
+  background-color: #2ad;
+  color: #fff;
+  text-align: center;
+  float: left;
+  align-content: center;
+  padding: 20px;
+  font-size: 18px;
+  font-family: 'Caviar Dreams bold';
+  text-transform: uppercase;
+  border: none;
+  transition-duration: 0.3s;
+  transition-property: background-color;
+}
+.services--button:hover{
+  background-color: #aad
+}
+.services--button:active{
+  background-color: #666;
+  color: #000;
 }
 .index-text-info{
   text-align: justify;
@@ -185,6 +198,8 @@
 .title-note{
   font-family: inherit;
   box-sizing: border-box;
+  display: block;
+  width: 100%;
   height: auto;
   background: #444;
   padding: 4px;
@@ -214,16 +229,11 @@
   border: transparent;
 }
 .header{
+  max-width: 100%;
+  width: 100%;
   box-sizing: border-box;
   display: block;
   background:#fffd;
   padding: 5px;
   margin: 0;
-}
-.services{
-  box-sizing:border-box;
-  display: block;
-  padding: 5px 15px;
-  max-width: 0.45rem;
-  max-width: 0.5rem;
 }
